@@ -36,7 +36,7 @@ public class ArmorPlateHUDClient implements ClientModInitializer {
     private static final int ORANGE = 0xFFFFA52E;
     private static final int WHITE = 0xFFFFFFFF;
 
-    private static final int SLOT_WIDTH = 23;
+    private static final int SLOT_WIDTH = 24;
     private static final int SLOT_HEIGHT = 32;
     private static final int SLOT_SPACING = 25;
 
@@ -62,7 +62,7 @@ public class ArmorPlateHUDClient implements ClientModInitializer {
         long now = System.currentTimeMillis();
 
         int startX = graphics.guiWidth() / 2 + 100;
-        int y = graphics.guiHeight() - 34;
+        int y = graphics.guiHeight() - 35;
 
         boolean criticalActive = false;
         boolean lowTriggered = false;
