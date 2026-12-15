@@ -62,7 +62,7 @@ public class ArmorPlateHUDClient implements ClientModInitializer {
         long now = System.currentTimeMillis();
 
         int startX = graphics.guiWidth() / 2 + 100;
-        int y = graphics.guiHeight() - 39;
+        int y = graphics.guiHeight() - 34;
 
         boolean criticalActive = false;
         boolean lowTriggered = false;
