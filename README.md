@@ -10,7 +10,10 @@ A light-weight armor HUD mod for Minecraft.
 
 ## Compatibility
 • Minecraft: 26.2
+
 • Mod Loader: Fabric
+
+• Works with MJ Launcher.
 
 ## Installation
 1. Install Fabric Loader.
