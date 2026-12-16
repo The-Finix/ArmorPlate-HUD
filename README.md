@@ -1,28 +1,27 @@
-# ArmorPlate HUD
+### ArmorPlate HUD
+Want to prevent your armor from breaking, especially during PvP?
 
-A light-weight armor HUD mod for Minecraft.
+Can't keep checking your armor's durability while fighting?
 
-## Features
-• Displays individual armor durability.
+You've come to the right place!
 
-• Shows durability percentages.
+ArmorPlate HUD is a light-weight mod that shows the durability of equipped armor horizontally beside the hotbar and shows **Armor Durability Warning**(s) if the durability of armor gets low.
 
-• Warning messages when armor durability gets low.
+### Features
+•Minimalist Armor HUD for equipped armor.
 
-• Minimal HUD design.
+•Armor Durability Warning at 20% durability or lower than 20%,but higher than 5%.
 
-## Compatibility
-• Minecraft: 26.2
+•Armor Durability Warning at 5% durability or lower.
 
-• Mod Loader: Fabric
+### Installation
+•Install Fabric loader.
 
-• Works with MJ Launcher.
+•Download the required and compatible versions of [Fabric API](https://modrinth.com/mod/fabric-api) and **ArmorPlate HUD**.
 
-## Installation
-1. Install Fabric Loader.
-2. Download ArmorPlate HUD.
-3. Place the mod `.jar` file into your `mods` folder.(Ensure that you have 'Fabric API')
-4. Launch Minecraft.
+•Move/Copy the `.jar` files into the `.minecraft/mods` folder.
 
-## License
-The mod is distributed under GNU GPL-v3 License only.
+•Launch Minecraft using the Fabric profile.
+
+### License
+The mod is distributed under GNU GPL-v3-only lincense.
