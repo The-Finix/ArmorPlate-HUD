@@ -1,9 +1,22 @@
 # ArmorPlate HUD
 
-## Setup
+A light-weight armor HUD mod for Minecraft.
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+## Features
+• Displays individual armor durability.
+• Shows durability percentages.
+• Warning messages when armor durability gets low.
+• Minimal HUD design.
 
-## License
+## Compatibility
+• Minecraft: 26.2
+• Mod Loader: Fabric
 
-This template is available under the GPL-v3-only.
+## Installation
+1. Install Fabric Loader.
+2. Download ArmorPlate HUD.
+3. Place the mod `.jar` file into your `mods` folder.(Ensure that you have 'Fabric API')
+4. Launch Minecraft.
+
+##License
+The mod is distributed under GNU GPL-v3 License only.
