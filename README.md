@@ -1,10 +1,4 @@
 ### ArmorPlate HUD
-Want to prevent your armor from breaking, especially during PvP?
-
-Can't keep checking your armor's durability while fighting?
-
-You've come to the right place!
-
 ArmorPlate HUD is a light-weight mod that shows the durability of equipped armor horizontally beside the hotbar and shows **Armor Durability Warning**(s) if the durability of armor gets low.
 
 ### Features
