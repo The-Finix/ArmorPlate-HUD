@@ -30,7 +30,7 @@ public class ArmorPlateHUDClient implements ClientModInitializer {
         "⚠ CRITICAL ARMOR DURABILITY!";
 
     private static final String LOW_WARNING =
-        "! Armor durability is low!";
+        "⚠ Armor durability is low!";
 
     private static final int RED = 0xFFFF3030;
     private static final int ORANGE = 0xFFFFA52E;
