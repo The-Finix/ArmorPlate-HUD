@@ -4,8 +4,11 @@ A light-weight armor HUD mod for Minecraft.
 
 ## Features
 • Displays individual armor durability.
+
 • Shows durability percentages.
+
 • Warning messages when armor durability gets low.
+
 • Minimal HUD design.
 
 ## Compatibility
