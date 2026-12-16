@@ -18,5 +18,5 @@ A light-weight armor HUD mod for Minecraft.
 3. Place the mod `.jar` file into your `mods` folder.(Ensure that you have 'Fabric API')
 4. Launch Minecraft.
 
-##License
+## License
 The mod is distributed under GNU GPL-v3 License only.
